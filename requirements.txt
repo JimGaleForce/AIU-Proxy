@@ -1,0 +1,17 @@
+# AIU CORS Proxy - Python Dependencies
+# =====================================
+
+# Flask web framework
+Flask==3.0.0
+
+# CORS support for Flask
+Flask-Cors==4.0.0
+
+# HTTP client library with streaming support
+requests==2.31.0
+
+# WSGI server for production deployment (optional)
+gunicorn==21.2.0
+
+# For Windows compatibility (optional)
+waitress==2.1.2
